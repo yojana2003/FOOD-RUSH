@@ -10,10 +10,13 @@ FoodRush is a modern and fully responsive food ordering web application built us
 
 ---
 
-## 💻 GitHub Repository
+## 👨‍💻 Connect With Me
 
-🔗 GitHub: https://github.com/yojana2003?tab=repositories
+### GitHub
+🔗 https://github.com/yojana2003?tab=repositories
 
+### LinkedIn
+🔗 https://www.linkedin.com/in/yojana-chaudhari-086924397/
 ---
 
 ## ✨ Features
